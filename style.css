@@ -232,6 +232,15 @@ html {
     min-height: 120px;
     display: flex;
     align-items: center;
+    .catalog-card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.catalog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
 }
 
 /* PROJECTS */
@@ -358,4 +367,15 @@ html {
     .contact-info h2 {
         font-size: 28px;
     }
+}
+
+.section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.section.visible {
+    opacity: 1;
+    transform: translateY(0);
 }
